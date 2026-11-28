@@ -1,0 +1,17 @@
+{
+  "name": "DeckDRD",
+  "version": "1.0.5",
+  "author": "rosakodu",
+  "flags": ["root"],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "utility",
+      "network",
+      "usb",
+      "smb",
+      "file-transfer"
+    ],
+    "description": "Turn Steam Deck into a high-speed USB-C DRD and LAN network drive (SMB) without terminal or extra PC apps."
+  }
+}
