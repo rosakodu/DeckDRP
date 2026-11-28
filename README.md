@@ -1,3 +1,11 @@
+<p align="center">
+  <a href="https://deckyloader.ru/">
+    <img src="assets/plugin_store.png" alt="Decky Loader Россия" width="128">
+  </a>
+  <br>
+  <strong>Плагин сделан при поддержке <a href="https://deckyloader.ru/">Decky Loader Россия</a></strong>
+</p>
+
 # DeckDRD
 
 DeckDRD публикует папки Steam Deck через SMB по USB‑C и, по выбору, через Wi‑Fi.
